@@ -1,1 +1,13 @@
 
+
+----------------------------------------------------------------
+----------------------------------------------------------------
+
+
+Seprates cross cutting Concern from main business logic
+                ^
+                |
+programming paradigm (likhne ka tarika)
+                ^
+                |
+AOP Aspect oriented Programming
